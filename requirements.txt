@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+requests
+numpy
+soundfile
+scipy
+joblib
+scikit-learn
+xgboost
